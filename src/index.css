@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.shibuya-hero-glow {
+  background-image:
+    radial-gradient(circle at 18% 22%, rgba(255, 59, 92, 0.2) 0%, transparent 45%),
+    radial-gradient(circle at 82% 28%, rgba(59, 130, 246, 0.22) 0%, transparent 48%),
+    radial-gradient(circle at 68% 80%, rgba(0, 240, 255, 0.12) 0%, transparent 40%),
+    linear-gradient(to right, rgba(0, 240, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 240, 255, 0.05) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+}
+
+.shibuya-neon-card {
+  box-shadow: 0 0 24px rgba(0, 240, 255, 0.18);
+}
+
+.akiba-grid {
+  background-image:
+    linear-gradient(to right, rgba(0, 240, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 240, 255, 0.06) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.akiba-glow {
+  box-shadow: 0 0 24px rgba(0, 240, 255, 0.22);
+}
+
+.jp-watermark {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  user-select: none;
+  pointer-events: none;
+}
