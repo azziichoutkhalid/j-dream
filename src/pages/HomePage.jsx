@@ -11,7 +11,7 @@ export default function HomePage() {
   const navigate = useNavigate();
 
   const home = t.home;
-  const featuredMentors = t.mentors.mentorsList.slice(0, 3);
+  const featuredMentors = t.mentors.mentorsList;
 
   const handleRegionQuickStart = (regionValue) => {
     setQuizPresetRegion(regionValue);
@@ -284,12 +284,14 @@ export default function HomePage() {
               </div>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-gutter-md items-stretch">
               {featuredMentors.map((mentor) => {
                 const badgeClasses =
                   mentor.badgeTone === 'gold'
                     ? 'bg-gold-tint text-rich-gold border-gold-tier'
-                    : 'bg-emerald-tint text-deep-emerald border-emerald-tier';
+                    : mentor.badgeTone === 'indigo'
+                      ? 'bg-platinum-tint text-light-secondary border-light-secondary/40'
+                      : 'bg-emerald-tint text-deep-emerald border-emerald-tier';
                 return (
                   <article
                     key={mentor.id}
@@ -298,25 +300,25 @@ export default function HomePage() {
                     <img
                       src={mentor.image}
                       alt={`${mentor.name}, ${mentor.badge}`}
-                      className="w-full h-64 object-cover object-top"
+                      className="w-full h-60 object-cover object-top"
                     />
-                    <div className="p-gutter-lg flex flex-col gap-gutter-sm flex-1 justify-between">
+                    <div className="p-gutter-md flex flex-col gap-gutter-sm flex-1 justify-between">
                       <div className="flex flex-col gap-gutter-xs">
-                        <div className="flex items-center justify-between gap-gutter-sm">
-                          <h3 className="font-headline text-title-lg text-light-on-surface">
+                        <div className="flex items-center justify-between gap-gutter-xs">
+                          <h3 className="font-headline text-title-md text-light-on-surface">
                             {mentor.name}
                           </h3>
-                          <span className="font-mono text-mono-sm text-light-on-surface-variant">
+                          <span className="font-mono text-mono-sm text-light-on-surface-variant shrink-0">
                             {mentor.origin}
                           </span>
                         </div>
-                        <p className="font-body text-body-md text-light-on-surface-variant">
-                          {mentor.university}
+                        <p className="font-body text-label-md text-light-on-surface-variant">
+                          {mentor.universityShort}
                         </p>
                       </div>
-                      <div className="pt-gutter-sm border-t border-light-outline flex items-center justify-between gap-gutter-sm">
+                      <div className="pt-gutter-sm border-t border-light-outline flex items-center justify-between gap-gutter-xs">
                         <span
-                          className={`px-3 py-1 rounded-sm border font-label text-label-sm ${badgeClasses}`}
+                          className={`px-2.5 py-1 rounded-sm border font-label text-label-sm ${badgeClasses}`}
                         >
                           {mentor.badge}
                         </span>

@@ -4,10 +4,11 @@ export const IMAGES = {
   shibuyaNightscape: `${ASSET_BASE}images/shibuya-nightscape.jpg`,
   japanNatureBg: `${ASSET_BASE}images/japan-nature-bg.jpg`,
   japanCultureBg: `${ASSET_BASE}images/japan-culture-bg.jpg`,
-  salma: `${ASSET_BASE}images/mentor-salma.jpg`,
-  marcAntoine: `${ASSET_BASE}images/mentor-marc.jpg`,
-  amina: `${ASSET_BASE}images/mentor-amina.jpg`,
-  david: `${ASSET_BASE}images/mentor-david.jpg`,
+  channel1: `${ASSET_BASE}images/mentor-channel-1.jpg`,
+  channel2: `${ASSET_BASE}images/mentor-channel-2.jpg`,
+  channel3: `${ASSET_BASE}images/mentor-channel-3.jpg`,
+  channel4: `${ASSET_BASE}images/mentor-channel-4.jpg`,
+  channel5: `${ASSET_BASE}images/mentor-channel-5.jpg`,
 };
 
 export const CALENDLY_URL = 'https://calendly.com/azziichoutkhalid/30min';
@@ -287,7 +288,7 @@ export const translations = {
       founderEyebrow: 'FOUNDER PROMISE',
       founderQuote:
         '“We don’t guess what Japanese professors want in a Research Proposal—we sat across the interview table and won.”',
-      founderAuthor: 'Salma Bennani • Co-Founder, MEXT Alumna',
+      founderAuthor: 'Channel Number 1 • Co-Founder, MEXT Alumnus',
       metrics: [
         '100% Alumni-Led Mentors',
         'Africa, Canada & US Coverage',
@@ -305,8 +306,8 @@ export const translations = {
       ],
       mentorsList: [
         {
-          id: 'salma',
-          name: 'Salma Bennani',
+          id: 'channel-1',
+          name: 'Channel Number 1',
           origin: 'MOROCCO',
           badge: 'MEXT Scholar',
           badgeTone: 'emerald',
@@ -318,11 +319,11 @@ export const translations = {
           languages: 'EN / FR / JP',
           quote:
             '“Anchor your research proposal in a specific Japanese lab’s recent paper before emailing.”',
-          image: IMAGES.salma,
+          image: IMAGES.channel1,
         },
         {
-          id: 'marc',
-          name: 'Marc-Antoine Tremblay',
+          id: 'channel-2',
+          name: 'Channel Number 2',
           origin: 'CANADA',
           badge: 'MEXT & JASSO',
           badgeTone: 'gold',
@@ -334,11 +335,11 @@ export const translations = {
           languages: 'FR / EN / JP',
           quote:
             '“Keep your embassy interview answers concise, measurable, and tied to Japan-Canada ties.”',
-          image: IMAGES.marcAntoine,
+          image: IMAGES.channel2,
         },
         {
-          id: 'amina',
-          name: 'Amina Ochieng',
+          id: 'channel-3',
+          name: 'Channel Number 3',
           origin: 'KENYA',
           badge: 'JICA ABE Fellow',
           badgeTone: 'emerald',
@@ -350,11 +351,11 @@ export const translations = {
           languages: 'EN / SW / JP',
           quote:
             '“JICA committees look for clear industrial impact back home—connect your thesis to real policy.”',
-          image: IMAGES.amina,
+          image: IMAGES.channel3,
         },
         {
-          id: 'david',
-          name: 'David Carter',
+          id: 'channel-4',
+          name: 'Channel Number 4',
           origin: 'USA',
           badge: 'Uni Full Ride',
           badgeTone: 'indigo',
@@ -366,7 +367,23 @@ export const translations = {
           languages: 'EN / JP',
           quote:
             '“University-track full rides have rolling deadlines—start professor outreach 8 months early.”',
-          image: IMAGES.david,
+          image: IMAGES.channel4,
+        },
+        {
+          id: 'channel-5',
+          name: 'Channel Number 5',
+          origin: 'SENEGAL',
+          badge: 'MEXT & JASSO',
+          badgeTone: 'gold',
+          tagLine: 'SENEGAL • MEXT & JASSO',
+          tagColor: 'text-rich-gold',
+          university: 'Osaka University • PhD Public Policy',
+          universityShort: 'Osaka University • PhD Public Policy',
+          scholarships: ['MEXT', 'JASSO', 'Uni Full Ride'],
+          languages: 'FR / EN / JP',
+          quote:
+            '“Pair strong academic references with a crystal-clear post-graduation roadmap in Japan or Africa.”',
+          image: IMAGES.channel5,
         },
       ],
       methodologyEyebrow: 'OUR METHODOLOGY',
@@ -819,7 +836,7 @@ export const translations = {
       founderEyebrow: 'PROMESSE DES FONDATEURS',
       founderQuote:
         '« Nous ne devinons pas ce qu’attendent les professeurs japonais dans un projet de recherche—nous avons passé l’entretien et réussi. »',
-      founderAuthor: 'Salma Bennani • Co-Fondatrice, Alumna MEXT',
+      founderAuthor: 'Channel Number 1 • Co-Fondateur, Alumni MEXT',
       metrics: [
         '100% Mentors Alumni',
         'Afrique, Canada & États-Unis',
@@ -837,12 +854,12 @@ export const translations = {
       ],
       mentorsList: [
         {
-          id: 'salma',
-          name: 'Salma Bennani',
+          id: 'channel-1',
+          name: 'Channel Number 1',
           origin: 'MAROC',
-          badge: 'Lauréate MEXT',
+          badge: 'Lauréat MEXT',
           badgeTone: 'emerald',
-          tagLine: 'MAROC • LAURÉATE MEXT',
+          tagLine: 'MAROC • LAURÉAT MEXT',
           tagColor: 'text-deep-emerald',
           university: 'Université de Tokyo • MSc Ingénierie Urbaine',
           universityShort: 'Univ. de Tokyo • MSc Ing. Urbaine',
@@ -850,11 +867,11 @@ export const translations = {
           languages: 'EN / FR / JP',
           quote:
             '« Ancrez votre projet de recherche dans une publication récente du laboratoire japonais avant d’écrire au professeur. »',
-          image: IMAGES.salma,
+          image: IMAGES.channel1,
         },
         {
-          id: 'marc',
-          name: 'Marc-Antoine Tremblay',
+          id: 'channel-2',
+          name: 'Channel Number 2',
           origin: 'CANADA',
           badge: 'MEXT & JASSO',
           badgeTone: 'gold',
@@ -866,15 +883,15 @@ export const translations = {
           languages: 'FR / EN / JP',
           quote:
             '« Gardez vos réponses d’entretien d’ambassade concises, mesurables et reliées aux liens Japon-Canada. »',
-          image: IMAGES.marcAntoine,
+          image: IMAGES.channel2,
         },
         {
-          id: 'amina',
-          name: 'Amina Ochieng',
+          id: 'channel-3',
+          name: 'Channel Number 3',
           origin: 'KENYA',
-          badge: 'Lauréate JICA ABE',
+          badge: 'Lauréat JICA ABE',
           badgeTone: 'emerald',
-          tagLine: 'KENYA • LAURÉATE JICA ABE',
+          tagLine: 'KENYA • LAURÉAT JICA ABE',
           tagColor: 'text-deep-emerald',
           university: 'Tokyo Tech • MSc Systèmes Énergétiques',
           universityShort: 'Tokyo Tech • MSc Énergie',
@@ -882,11 +899,11 @@ export const translations = {
           languages: 'EN / SW / JP',
           quote:
             '« Les jurys JICA recherchent un impact industriel concret dans votre pays—reliez votre mémoire au terrain. »',
-          image: IMAGES.amina,
+          image: IMAGES.channel3,
         },
         {
-          id: 'david',
-          name: 'David Carter',
+          id: 'channel-4',
+          name: 'Channel Number 4',
           origin: 'ÉTATS-UNIS',
           badge: 'Bourse Univ.',
           badgeTone: 'indigo',
@@ -898,7 +915,23 @@ export const translations = {
           languages: 'EN / JP',
           quote:
             '« Les bourses d’universités ont des dates variables—commencez le contact professeurs 8 mois à l’avance. »',
-          image: IMAGES.david,
+          image: IMAGES.channel4,
+        },
+        {
+          id: 'channel-5',
+          name: 'Channel Number 5',
+          origin: 'SÉNÉGAL',
+          badge: 'MEXT & JASSO',
+          badgeTone: 'gold',
+          tagLine: 'SÉNÉGAL • MEXT & JASSO',
+          tagColor: 'text-rich-gold',
+          university: 'Université d’Osaka • PhD Politiques Publiques',
+          universityShort: 'Univ. d’Osaka • PhD Politiques Pub.',
+          scholarships: ['MEXT', 'JASSO', 'Uni Full Ride'],
+          languages: 'FR / EN / JP',
+          quote:
+            '« Associez des recommandations académiques solides à un projet de carrière limpide au Japon ou en Afrique. »',
+          image: IMAGES.channel5,
         },
       ],
       methodologyEyebrow: 'NOTRE MÉTHODOLOGIE',
